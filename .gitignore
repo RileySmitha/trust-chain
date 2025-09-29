@@ -1,0 +1,43 @@
+# dependencies
+node_modules/
+**/node_modules/
+
+# environment
+.env
+.env.*
+.env.local
+**/.env
+**/.env.*
+**/.env.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# next.js
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+
+# vercel/turbo
+.vercel/
+.turbo/
+
+# coverage and caches
+coverage/
+.cache/
+
+# hardhat/build caches
+backend/cache/
+backend/artifacts/
+
+# editor/OS
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+
